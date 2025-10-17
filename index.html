@@ -4,28 +4,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hello from Render</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.1.3/css/bootstrap.min.css" rel="stylesheet">
     <style>
         body {
+            /* Set a gradient background from purple to pink */
+            background: linear-gradient(to right, purple, pink);
             height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
             margin: 0;
-            background: linear-gradient(to right, blue, green);
-            color: white;
-            text-align: center;
+            font-family: Arial, sans-serif;
         }
         h1 {
-            font-size: 4rem;
+            /* Center the text and apply bouncing animation */
+            font-size: 3rem;
+            color: white;
+            animation: bounce 2s infinite;
+        }
+        /* Bouncing animation keyframes */
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-30px);
+            }
+            60% {
+                transform: translateY(-15px);
+            }
         }
     </style>
 </head>
 <body>
-    <h1>Hello from Render</h1>
+    <h1>Hello from Render - Round 2</h1>
     <script>
-        // JavaScript can be used here for any future functionality
-        console.log('Hello from Render');
+        // Function to log errors in the console
+        function logError(error) {
+            console.error('An error occurred:', error);
+        }
+        // Example of a functional operation that could throw an error
+        try {
+            // Simulating a fetch operation (this is just for demonstration)
+            // In a real application, you would replace this with actual fetch logic
+            throw new Error('Simulated fetch error');
+        } catch (error) {
+            logError(error);
+        }
     </script>
 </body>
 </html>
